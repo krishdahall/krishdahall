@@ -60,12 +60,7 @@ Project summaries describe ongoing work; public source links will be added as re
 
 <div align="center">
 
-<a href="https://github.com/krishdahall?tab=repositories">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=krishdahall&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api?username=krishdahall&amp;show_icons=true&amp;theme=default&amp;hide_border=true" alt="GitHub statistics" />
-</picture>
-</a>
+[View GitHub contributions](https://github.com/krishdahall#js-contribution-activity) · [Public repositories](https://github.com/krishdahall?tab=repositories)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishdahall/krishdahall/output/snake-dark.svg" />
