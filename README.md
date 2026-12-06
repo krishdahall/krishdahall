@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header-energy.svg" width="100%" alt="Krish Dahal — Engineering, Research, Software" />
+<img src="./assets/header-field.svg" width="100%" alt="Krish Dahal — Engineering, Research, Software" />
 
 [About](#01--about) · [Projects](#02--projects) · [Toolbox](#03--toolbox) · [Activity](#04--activity) · [Roadmap](#05--roadmap)
 
