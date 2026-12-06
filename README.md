@@ -1,40 +1,95 @@
 <div align="center">
-  <h1>Hi there, I'm Krish Dahal </h1>
-  <p><em>Computer Science & Financial Engineering Enthusiast</em></p>
 
-  <!-- Dynamic Tech Stack Badges -->
-  <p>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-    <img src="https://img.shields.io/badge/TradingView-13161B?style=for-the-badge&logo=tradingview&logoColor=blue" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-    <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  </p>
+<img src="./assets/header.svg" width="100%" alt="Krish Dahal — Engineering, Research, Software" />
+
+[About](#01--about) · [Projects](#02--projects) · [Toolbox](#03--toolbox) · [Activity](#04--activity) · [Roadmap](#05--roadmap)
+
 </div>
 
+### 01 / About
+
+I'm a student developer exploring **electrical & computer engineering, applied mathematics, and software systems.** I like building useful tools and understanding how they work from first principles.
+
+```yaml
+focus: hardware + software + mathematics
+currently: building, experimenting, learning
+principles: simplicity, reproducibility, thoughtful design
+```
+
+### 02 / Projects
+
+<details open>
+<summary><b>Cortex</b> — Local-first knowledge management</summary>
+
+A personal desktop workspace for organizing knowledge and connecting ideas. Focused on privacy, lightweight resource usage, and on-demand AI integration.
+
+</details>
+
+<details>
+<summary><b>Quantitative research</b> — Market data & statistical modeling</summary>
+
+Exploring intraday market behavior, backtesting methodology, and reproducible statistical analysis. Interested in separating genuine signals from noise.
+
+</details>
+
+<details>
+<summary><b>Algorithms</b> — Competitive programming</summary>
+
+Practicing problem-solving, simulation, and data structures in Java.
+
+</details>
+
+<details>
+<summary><b>Engineering & web development</b> — Useful systems</summary>
+
+Exploring electronics and computational systems while building web tools for community use.
+
+</details>
+
+Project summaries describe ongoing work; public source links will be added as repositories become available.
+
+[Explore public repositories](https://github.com/krishdahall?tab=repositories)
+
+### 03 / Toolbox
+
+<img src="https://skillicons.dev/icons?i=java,python,html,css,js,git,github,vscode&theme=dark" alt="Java, Python, HTML, CSS, JavaScript, Git, GitHub, VS Code" />
+
+**Learning:** algorithms, statistical modeling, electronics and software architecture.
+
+### 04 / Activity
+
+<div align="center">
+
+<a href="https://github.com/krishdahall?tab=repositories">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=krishdahall&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=krishdahall&amp;show_icons=true&amp;theme=default&amp;hide_border=true" alt="GitHub statistics" />
+</picture>
+</a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishdahall/krishdahall/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/krishdahall/krishdahall/output/snake.svg" alt="Animated GitHub contribution history" width="100%" />
+</picture>
+
+<sub>Contribution animation updates daily.</sub>
+
+</div>
+
+### 05 / Roadmap
+
+<details>
+<summary><b>What I'm exploring next</b></summary>
+
+- Electrical and computer engineering fundamentals
+- More efficient algorithms and data structures
+- Reproducible quantitative experiments
+- Lightweight, local-first software architecture
+
+</details>
+
 ---
 
-### About Me
-I'm a developer and student passionate about building high-performance applications at the intersection of **Computer Science** and **Finance Engineering**. My work focuses on financial algorithms, data analysis, and software engineering.
-
-- **Focus Areas:** Trading, Data Structures, Website Dev., & Algorithms
-- **Current Tech Stack:** Python, C++, Codex, Claude, Git
-- **Goals:** Pursuing studies in Computer Science & Financial Engineering, building open-source quant tools & website development
-
----
-
-### Tech Stack & Tools
-
-| Domain | Technologies / Tools |
-| :--- | :--- |
-| **Languages** | Python, C++, Pine Script |
-| **Trading & Markets** | NASDAQ-100, S&P 500, Futures Markets |
-| **Developer Tools** | Git, GitHub, VS Code, Claude API, Codex |
-
----
-
-### Featured Focus & Projects
-
-- **Technical Indicators & Quant Scripts:** Custom TradingView indicators including order flow, VWAP analysis, and automated market structure detection.
-- **Algorithm Development:** Exploring backtesting models, statistical arbitrage strategies, and execution logic in Python and C++.
-- **Full-Stack Web Engineering:** Developing scalable web platforms, custom UI/UX design systems, and performant web architecture using modern frontend and backend technologies.
+<div align="center">
+<sub>Build. Test. Iterate.</sub>
+</div>
