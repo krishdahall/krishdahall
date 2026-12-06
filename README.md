@@ -62,12 +62,9 @@ Project summaries describe ongoing work; public source links will be added as re
 
 [View GitHub contributions](https://github.com/krishdahall#js-contribution-activity) · [Public repositories](https://github.com/krishdahall?tab=repositories)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishdahall/krishdahall/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/krishdahall/krishdahall/output/snake.svg" alt="Animated GitHub contribution history" width="100%" />
-</picture>
+<img src="./assets/activity.svg" width="100%" alt="Public GitHub repositories, stars and forks" />
 
-<sub>Contribution animation updates daily.</sub>
+<sub>Public GitHub metrics refreshed daily using the official GitHub API.</sub>
 
 </div>
 
