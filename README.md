@@ -25,6 +25,8 @@ Volunteer-built English and Nepali website for the temple community. I developed
 
 [View the project and source code](https://github.com/krishdahall/vermont-hindu-temple-dev)
 
+[Visit the live website](https://vthindutemple.vercel.app/en)
+
 </details>
 
 <details open>
