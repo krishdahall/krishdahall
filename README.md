@@ -19,6 +19,15 @@ principles: simplicity, reproducibility, thoughtful design
 ### 02 / Projects
 
 <details open>
+<summary><b>Vermont Hindu Temple</b> — Bilingual community website</summary>
+
+Volunteer-built English and Nepali website for the temple community. I developed its staff portal for publishing events, schedules, announcements, galleries, and pooja services, with individual accounts and permissions.
+
+[View the project and source code](https://github.com/krishdahall/vermont-hindu-temple-dev)
+
+</details>
+
+<details open>
 <summary><b>Cortex</b> — Local-first knowledge management</summary>
 
 A personal desktop workspace for organizing knowledge and connecting ideas. Focused on privacy, lightweight resource usage, and on-demand AI integration.
@@ -46,7 +55,7 @@ Exploring electronics and computational systems while building web tools for com
 
 </details>
 
-Project summaries describe ongoing work; public source links will be added as repositories become available.
+Other summaries describe ongoing work. I'll link their source when it's ready to share.
 
 [Explore public repositories](https://github.com/krishdahall?tab=repositories)
 
@@ -64,7 +73,7 @@ Project summaries describe ongoing work; public source links will be added as re
 
 <img src="./assets/activity.svg" width="100%" alt="Public GitHub repositories, stars and forks" />
 
-<sub>Public GitHub metrics refreshed daily using the official GitHub API.</sub>
+<sub>Public GitHub metrics refreshed daily using the official GitHub API. My latest published project is the <a href="https://github.com/krishdahall/vermont-hindu-temple-dev">Vermont Hindu Temple website</a>.</sub>
 
 </div>
 
